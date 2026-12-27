@@ -1,0 +1,152 @@
+[
+ {
+  "id": "d1",
+  "restaurant_id": "r1",
+  "name": "Guntur Paneer Curry",
+  "price": 260,
+  "veg": "veg",
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "dairy"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d2",
+  "restaurant_id": "r1",
+  "name": "Spicy Veg Pulao",
+  "price": 220,
+  "veg": "veg",
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d3",
+  "restaurant_id": "r1",
+  "name": "Peanut Chutney Dosa",
+  "price": 140,
+  "veg": "veg",
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "peanut"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d4",
+  "restaurant_id": "r1",
+  "name": "Chicken 65",
+  "price": 280,
+  "veg": "nonveg",
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d5",
+  "restaurant_id": "r2",
+  "name": "Jain Paneer Tikka",
+  "price": 290,
+  "veg": "veg",
+  "jain_friendly": true,
+  "spice_level": 2,
+  "allergens": [
+   "dairy"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d6",
+  "restaurant_id": "r2",
+  "name": "Jain Dal Tadka",
+  "price": 180,
+  "veg": "veg",
+  "jain_friendly": true,
+  "spice_level": 1,
+  "allergens": [],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d7",
+  "restaurant_id": "r2",
+  "name": "Peanut Chikki",
+  "price": 90,
+  "veg": "veg",
+  "jain_friendly": true,
+  "spice_level": 0,
+  "allergens": [
+   "peanut"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d8",
+  "restaurant_id": "r2",
+  "name": "Family Feast Thali",
+  "price": 1100,
+  "veg": "veg",
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "dairy",
+   "gluten"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d9",
+  "restaurant_id": "r3",
+  "name": "Prawn Ghee Roast",
+  "price": 420,
+  "veg": "nonveg",
+  "jain_friendly": false,
+  "spice_level": 3,
+  "allergens": [
+   "shellfish",
+   "dairy"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d10",
+  "restaurant_id": "r3",
+  "name": "Egg Curry",
+  "price": 190,
+  "veg": "egg",
+  "jain_friendly": false,
+  "spice_level": 2,
+  "allergens": [
+   "egg"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ },
+ {
+  "id": "d11",
+  "restaurant_id": "r4",
+  "name": "Veg Burger",
+  "price": 120,
+  "veg": "veg",
+  "jain_friendly": false,
+  "spice_level": 1,
+  "allergens": [
+   "gluten"
+  ],
+  "prep_time_min": 15,
+  "rating": 4.2
+ }
+]
