@@ -43,7 +43,7 @@ These client setups still need to be tried by hand.
     python -m eval.run --delay 10         # all 40 intents, gentle on free tiers
 
 Writes `eval/results.md`. The clock is fixed at 13:00 so runs are repeatable. 
-### Baseline, 27 Dec 2026, gemini-3.5-flash-lite
+### Baseline, 27 Dec 2026, gemini-3.1-flash-lite
 
 | | Score |
 |---|---|
