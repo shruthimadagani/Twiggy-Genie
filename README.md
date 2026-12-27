@@ -2,7 +2,7 @@
 
 Order food from any MCP-capable assistant, or from Twiggy's own chat.
 
-**Live:** https://twiggy-genie-sm.onrender.com (MCP endpoint: `/mcp`)
+**Live:** https://twiggy-genie-dxun.onrender.com/ (MCP endpoint: `/mcp`)
 
 The live demo runs on free plans. Accounts, orders and tokens are erased when the server sleeps or
 restarts, so sign up again if a login stops working. The chat can hit the model's free-tier limit;
