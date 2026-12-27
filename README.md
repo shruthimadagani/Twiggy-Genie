@@ -2,7 +2,11 @@
 
 Order food from any MCP-capable assistant, or from Twiggy's own chat.
 
-> **Status:** loads the official dataset. No eval has been run with a real model yet.
+**Live:** https://twiggy-genie-sm.onrender.com (MCP endpoint: `/mcp`)
+
+The live demo runs on free plans. Accounts, orders and tokens are erased when the server sleeps or
+restarts, so sign up again if a login stops working. The chat can hit the model's free-tier limit;
+the MCP tools do not call a model. Built with AI coding help from Claude.
 
 ## Run
 
@@ -50,8 +54,20 @@ Writes `eval/results.md`. The clock is fixed at 13:00 so runs are repeatable.
 The correction: five "passes" said a dish had been added when none was, and one "fail" was right
 (no dish in that city fits the request). The 28 includes one request lost to a free-tier rate limit.
 Other faults: ordering on vague requests (5 cases) and ending with no reply after many searches (1).
-Fixes are in `genie/agent.py`; results after the fix have not been measured yet.
-Known gap: a substitution is not always explained to the user.
+Fixes are in `genie/agent.py` and the scorer in `eval/run.py`.
+
+**Rerun of the 12 failed or mis-scored cases:** 11/12 reported, 0 constraint violations. The one
+"fail" (no dessert fits that request) was a scoring error, fixed afterwards. A warning for
+unexplained substitutions was also added afterwards. The full 40 have not been rerun on the final
+code, so these numbers are not combined into a new score.
+
+**Cost and speed (first full run):** 4.6 tool calls per task, median 4.3 s per turn (max 23.4 s),
+617,697 input and 4,693 output tokens for 40 tasks. At $0.30 / $2.50 per million tokens
+([source](https://www.getmaxim.ai/bifrost/llm-cost-calculator/provider/gemini/model/gemini-3.5-flash-lite))
+that is about $0.20 in total, or $0.005 per task.
+
+The live site may use a different model (`gemini-3.1-flash-lite`) for its free-tier allowance; the
+numbers above are for `gemini-3.5-flash-lite`.
 
 ## Deploy
 
