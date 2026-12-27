@@ -1,0 +1,7 @@
+mcp==2.3.0
+starlette==1.7.0
+uvicorn==0.55.0
+httpx2
+pydantic>=2.13
+tzdata
+pytest
